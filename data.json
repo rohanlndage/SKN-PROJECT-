@@ -1,0 +1,62 @@
+{
+  "notes": [
+    {
+      "text": "my name is aditya narayan from satara",
+      "timestamp": "2026-02-11 15:40:11"
+    },
+    {
+      "text": "from satara",
+      "timestamp": "2026-02-11 15:48:02"
+    },
+    {
+      "text": "my name is rohan",
+      "timestamp": "2026-02-11 15:56:33"
+    },
+    {
+      "text": "is aditya",
+      "timestamp": "2026-02-11 15:57:13"
+    },
+    {
+      "text": "it is my friend aditya is my friend",
+      "timestamp": "2026-02-11 15:59:32"
+    }
+  ],
+  "emergency_contacts": [
+    "Emergency Contact: +1234567890"
+  ],
+  "emergency_location": {
+    "latitude": 18.5204,
+    "longitude": 73.8567
+  },
+  "contacts": [
+    "Mom",
+    "Dad",
+    "Friend",
+    "Doctor",
+    "Ambulance"
+  ],
+  "sms_log": [
+    {
+      "contact": "dad",
+      "message": "i am not good enough to carry your weight",
+      "timestamp": "2026-02-11 15:49:14"
+    }
+  ],
+  "sos_alerts": [
+    {
+      "timestamp": "2026-02-11 15:45:56",
+      "location": {
+        "latitude": 18.5204,
+        "longitude": 73.8567
+      }
+    },
+    {
+      "timestamp": "2026-02-11 15:57:22",
+      "location": {
+        "latitude": 18.5204,
+        "longitude": 73.8567
+      },
+      "contact": "Emergency Contact: +1234567890"
+    }
+  ]
+}
